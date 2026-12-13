@@ -1,5 +1,7 @@
 [![Architecture diagram of httpbyte/terraform-automation](https://gitdiagram.com/httpbyte/terraform-automation/diagram.png)](https://gitdiagram.com/httpbyte/terraform-automation?utm_source=readme&utm_medium=picture)
 
+<img width="5652" height="5492" alt="httpbyte-Terraform-Automation-diagram" src="https://github.com/user-attachments/assets/ae51256f-5055-4c5b-bd2d-d9b844bfb3f1" />
+
 
 Within this repository I was able to utilize Terraform and AWS to automate infrastructure provisioning;
 
