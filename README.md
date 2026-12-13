@@ -1,3 +1,6 @@
+[![Architecture diagram of httpbyte/terraform-automation](https://gitdiagram.com/httpbyte/terraform-automation/diagram.png)](https://gitdiagram.com/httpbyte/terraform-automation?utm_source=readme&utm_medium=picture)
+
+
 Within this repository I was able to utilize Terraform and AWS to automate infrastructure provisioning;
 
 - Provisioned cloud infrastructure on AWS using Terraform with a modular Infrastructure as Code (IaC) architecture
